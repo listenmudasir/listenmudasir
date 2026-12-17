@@ -1,83 +1,51 @@
-# 👋 Hi, I'm Mudasir Hussain Bhat
+<img src="./assets/profile.svg" width="100%" alt="Mudasir Hussain Bhat • Computer vision, video understanding and industrial inspection">
 
-🎓 **Ph.D. Research Scholar** in Computer Science & Information Engineering  
-🏫 **National Taipei University (NTPU), Taiwan**  
-🔬 **Research Assistant**, Intelligent Multimedia Systems Lab (IMSLab)
+<p align="center">
+  <a href="https://listenmudasir.github.io/"><strong>Academic homepage</strong></a> &nbsp; · &nbsp;
+  <a href="https://listenmudasir.github.io/#publications">Publications</a> &nbsp; · &nbsp;
+  <a href="https://linkedin.com/in/mudasir-hussain-bhat">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="mailto:listenmudasir@gmail.com">Email</a>
+</p>
 
----
+I’m **Mudasir Hussain Bhat**, a PhD student in Computer Science and Information Engineering at **National Taipei University**, Taiwan. I work as a research assistant in Prof. Daw-Tung Lin’s Intelligent Multimedia Systems Lab and as a computer vision intern at the **Industrial Technology Research Institute (ITRI)**.
 
-## 🧠 About Me
+I build vision–language models that pinpoint when events begin in long, untrimmed videos. My industrial vision projects cover GigE camera acquisition and pixel-level defect inspection.
 
-I am a **computer vision researcher** focused on building **reliable, interpretable, and deployment-oriented AI systems** for real-world visual understanding.  
-My work spans **surveillance video analytics, multimodal learning, object tracking, and vision–language models**, with strong emphasis on **temporal reasoning, robustness, and industrial applicability**.
+## Research
 
-I enjoy working at the intersection of **theory and practice**—from algorithmic design to system-level evaluation in unconstrained environments.
+**[TRACE-VL](https://listenmudasir.github.io/#publications) · Accepted at WACV 2027**
 
----
+A person sets down a bag. Did they leave it behind or pick it back up? We compare the scene before and after the action to identify changes that persist. TRACE-VL combines SigLIP 2 features at two time scales with text-initialized queries to detect illegal dumping and estimate when it began.
 
-## 🔍 Research Interests
+**[Boundary-sensitive start-time estimation](https://doi.org/10.1109/WACVW68408.2026.00072) · WACV Workshops 2026, WasteVision**
 
-- Human-Centered AI  
-- Surveillance Video Analytics & Temporal Event Localization  
-- Multi-Object & Multi-Camera Tracking  
-- Vision–Language Models (CLIP, Multimodal Transformers)  
-- Computational Imaging & Visual Perception  
+We combined VideoMAE features, motion cues and changes in scene state to localize short dumping events in untrimmed footage. On the IWDD 2026 private test set, we measured **D<sub>norm</sub> = 0.79** for onset localization and **F1 = 0.42** for detection.
 
----
+**[Region-aware pedestrian attribute recognition](https://doi.org/10.1007/978-3-032-04968-1_4) · CAIP 2025 · [Project](https://github.com/listenmudasir/PAR-2025)**
 
-## 🧪 Current Research
+We matched full-body and lower-body views against 160 text prompts using CLIP ViT-B/32. A graph attention network modeled relationships between attributes, achieving **69.8% mean accuracy** on the contest’s private test set.
 
-**Intelligent Multimedia Systems Lab (IMSLab), NTPU**  
-*Research Assistant | 2025 – Present*
+## Industrial machine vision
 
-- **Illegal Waste Dumping Detection & Start-Time Localization**  
-  Developed an **onset-centric temporal detection framework** using VideoMAE-based spatiotemporal encoders, motion/environmental cues, and multi-view temporal voting for accurate boundary localization in long surveillance videos.
+| Project | How it works |
+| --- | --- |
+| [Filter Annotation Refiner](https://github.com/listenmudasir/filter-annotation-refiner) | Converts YOLO boxes into polygon masks with SAM 3. A review queue surfaces uncertain masks alongside the source images. |
+| [Filter Inspection](https://github.com/listenmudasir/filter-inspection) | Uses WideResNet-50-2 and a feature pyramid network to segment surface defects on water filter cartridges. I integrated the model with [Robert Lee’s camera interface](https://github.com/RobertLee0522/NIRcam-first). |
+| [GigE Vision Monitor](https://github.com/listenmudasir/Poe-single-camera) | Streams camera frames through Aravis and GenICam. The PyQt interface tracks foreground coverage and logs changes over time. |
+| [Awesome Open Source AOI](https://github.com/listenmudasir/Awesome-OpenSource-AOI) | A directory I curate of 55 third-party projects for automated optical inspection, with licensing notes and a HALCON capability map. |
 
-- **Pedestrian Attribute Recognition (PAR 2025 Challenge)**  
-  Proposed a **region-aware multimodal framework** combining **CLIP embeddings and Graph Neural Networks (GNNs)** for structured attribute reasoning.  
-  → Published as a **full paper at CAIP 2025 (Springer LNCS)**.
+## Interactive lab and guides
 
-- **Gaze Estimation for Under-Display Camera (UDC) Images**  
-  Built an AI-based pipeline integrating **SCUNet**, **MobileViT**, and geometric modeling for robust gaze estimation in degraded imaging conditions.
+- **[Try CNN Foundations Lab](https://listenmudasir.github.io/cnn-foundations-lab/)** — Draw a character and follow its activations through convolution, pooling and classification in your browser. [Source](https://github.com/listenmudasir/cnn-foundations-lab)
+- **[Avoid temporal leakage](https://github.com/listenmudasir/temporal-leakage-aware-data-splitting)** — Learn how to keep adjacent frames and repeated views of the same object from leaking across training and test sets.
 
-- **Multi-Camera People Tracking (AI City Challenge 2024)**  
-  Designed a system with **tracklet refinement, appearance modeling, and spatio-temporal clustering** to reduce ID switches and improve cross-camera association.
+<details>
+<summary><strong>Technical background and earlier work</strong></summary>
 
----
+- **Tools** · Python, C++, PyTorch, TensorFlow, OpenCV, Detectron2, MMDetection and FastReID.
+- **Multi-camera tracking** · My master’s thesis at NTPU explored tracklet refinement and clustering for cross-camera identity association. I competed in the 2024 AI City Challenge, Track 1.
+- **Computational imaging** · I worked on gaze estimation with under-display cameras using SCUNet, MobileViT and geometric modeling. My [noise simulator](https://github.com/listenmudasir/Noise-Simulation) creates paired images for restoration experiments.
+- **Teaching** · Teaching assistant for Artificial Neural Networks and Deep Learning at NTPU.
+- **Scholarships** · EECS Graduate Scholarship at NTPU and the AICTE PMSSS Undergraduate Merit Scholarship in India.
 
-## 📄 Publications
-
-- **Boundary-Sensitive Start-Time Estimation with Onset-Centric Temporal Detection for Illegal Waste Dumping in Surveillance Video**  
-  *WasteVision 2026 Workshop (IEEE/CVF WACV 2026) — Accepted*
-
-- **A Region-Aware Multi-Modal Framework for Pedestrian Attribute Recognition via CLIP and Graph Neural Networks**  
-  *CAIP 2025, Springer LNCS, Las Palmas de Gran Canaria, Spain*
-
----
-
-## 🛠️ Technical Skills
-
-- **Programming:** Python, C++  
-- **Deep Learning:** PyTorch, TensorFlow  
-- **Computer Vision:** OpenCV, Torchvision, Detectron2, MMDetection, FastReID  
-- **Vision–Language Models:** CLIP, Transformers, LoRA, PEFT  
-- **Detection & Tracking:** End-to-end pipelines for object detection and multi-object tracking  
-- **Image & Video Processing:** Enhancement, segmentation, feature extraction, temporal modeling  
-
----
-
-## 🏆 Honors
-
-- EECS Graduate Scholarship (Full Funding), NTPU  
-- PMSSS Undergraduate Merit Scholarship, AICTE (India)
-
----
-
-## 📫 Connect With Me
-
-- 📧 Email: listenmudasir@gmail.com  
-- 💼 LinkedIn: https://linkedin.com/in/mudasir-hussain-bhat  
-
----
-
-> *“Research is not just about accuracy—it's about reliability, interpretability, and impact in the real world.”*
+</details>
