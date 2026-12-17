@@ -1,51 +1,53 @@
-<img src="./assets/profile.svg" width="100%" alt="Mudasir Hussain Bhat • Computer vision, video understanding and industrial inspection">
+# Mudasir Hussain Bhat
 
-<p align="center">
-  <a href="https://listenmudasir.github.io/"><strong>Academic homepage</strong></a> &nbsp; · &nbsp;
-  <a href="https://listenmudasir.github.io/#publications">Publications</a> &nbsp; · &nbsp;
-  <a href="https://linkedin.com/in/mudasir-hussain-bhat">LinkedIn</a> &nbsp; · &nbsp;
-  <a href="mailto:listenmudasir@gmail.com">Email</a>
-</p>
+[Homepage](https://listenmudasir.github.io/) · [DBLP](https://dblp.org/pid/415/5997.html) · [ORCID](https://orcid.org/0009-0004-9464-0064) · [BibTeX](publications.bib) · [Email](mailto:listenmudasir@gmail.com) · [LinkedIn](https://linkedin.com/in/mudasir-hussain-bhat)
 
-I’m **Mudasir Hussain Bhat**, a PhD student in Computer Science and Information Engineering at **National Taipei University**, Taiwan. I work as a research assistant in Prof. Daw-Tung Lin’s Intelligent Multimedia Systems Lab and as a computer vision intern at the **Industrial Technology Research Institute (ITRI)**.
+I’m a PhD student in Computer Science and Information Engineering at **National Taipei University**, Taiwan. I work as a research assistant in the [Intelligent Multimedia Systems Lab](https://imslab.csie.ntpu.edu.tw/), advised by [Prof. Daw-Tung Lin](https://www.csie.ntpu.edu.tw/~dalton/).
 
-I build vision–language models that pinpoint when events begin in long, untrimmed videos. My industrial vision projects cover GigE camera acquisition and pixel-level defect inspection.
+My research spans [multi-camera tracking](https://imslab.csie.ntpu.edu.tw/index.php/member), pedestrian attribute recognition and video understanding. I now study **temporal localization in untrimmed video**. How can a vision–language model pinpoint the start of an event when the clearest evidence appears after the action ends?
 
-## Research
+## Selected publications
 
-**[TRACE-VL](https://listenmudasir.github.io/#publications) · Accepted at WACV 2027**
+**[TRACE-VL: Change-Aware Vision–Language Modeling for Illegal Waste Dumping Detection and Onset Estimation](https://listenmudasir.github.io/#publications)**<br>
+**Mudasir Hussain Bhat**, Daw-Tung Lin<br>
+IEEE/CVF Winter Conference on Applications of Computer Vision · **WACV 2027** · Accepted
 
-A person sets down a bag. Did they leave it behind or pick it back up? We compare the scene before and after the action to identify changes that persist. TRACE-VL combines SigLIP 2 features at two time scales with text-initialized queries to detect illegal dumping and estimate when it began.
+We measure persistent changes in a scene by comparing SigLIP 2 embeddings before and after each candidate onset. TRACE-VL models these changes at two time scales and uses text descriptions of visually similar activities to distinguish dumping from waste collection.
 
-**[Boundary-sensitive start-time estimation](https://doi.org/10.1109/WACVW68408.2026.00072) · WACV Workshops 2026, WasteVision**
+[![Four video sequences showing a dumping event at 34 seconds, litter collection, a bin being emptied, and previously discarded items.](https://listenmudasir.github.io/images/pubs/tracevl.jpg)](https://listenmudasir.github.io/images/pubs/tracevl.jpg)
 
-We combined VideoMAE features, motion cues and changes in scene state to localize short dumping events in untrimmed footage. On the IWDD 2026 private test set, we measured **D<sub>norm</sub> = 0.79** for onset localization and **F1 = 0.42** for detection.
+*In (a), the target is the release at 34 s. The frame at 45 s confirms that the bag stayed behind. In (d), waste is visible throughout the clip, but no disposal event occurs.*
 
-**[Region-aware pedestrian attribute recognition](https://doi.org/10.1007/978-3-032-04968-1_4) · CAIP 2025 · [Project](https://github.com/listenmudasir/PAR-2025)**
+---
 
-We matched full-body and lower-body views against 160 text prompts using CLIP ViT-B/32. A graph attention network modeled relationships between attributes, achieving **69.8% mean accuracy** on the contest’s private test set.
+**[Boundary-Sensitive Start-Time Estimation with Onset-centric Temporal Detection for Illegal Waste Dumping in Surveillance Video](https://doi.org/10.1109/WACVW68408.2026.00072)**<br>
+**Mudasir Hussain Bhat**, Daw-Tung Lin<br>
+WasteVision Workshop at **WACV 2026** · pp. 637–644 · [Architecture](https://listenmudasir.github.io/images/pubs/onset-wacvw26.jpg)
 
-## Industrial machine vision
+We combine motion cues from VideoMAE features with changes in scene state. The model estimates an onset time for each clip, then combines predictions across clips by voting.
 
-| Project | How it works |
-| --- | --- |
-| [Filter Annotation Refiner](https://github.com/listenmudasir/filter-annotation-refiner) | Converts YOLO boxes into polygon masks with SAM 3. A review queue surfaces uncertain masks alongside the source images. |
-| [Filter Inspection](https://github.com/listenmudasir/filter-inspection) | Uses WideResNet-50-2 and a feature pyramid network to segment surface defects on water filter cartridges. I integrated the model with [Robert Lee’s camera interface](https://github.com/RobertLee0522/NIRcam-first). |
-| [GigE Vision Monitor](https://github.com/listenmudasir/Poe-single-camera) | Streams camera frames through Aravis and GenICam. The PyQt interface tracks foreground coverage and logs changes over time. |
-| [Awesome Open Source AOI](https://github.com/listenmudasir/Awesome-OpenSource-AOI) | A directory I curate of 55 third-party projects for automated optical inspection, with licensing notes and a HALCON capability map. |
+---
 
-## Interactive lab and guides
+**[A Region-Aware Multi-modal Framework for Pedestrian Attribute Recognition via CLIP and Graph Neural Networks](https://doi.org/10.1007/978-3-032-04968-1_4)**<br>
+**Mudasir Hussain Bhat**, Daw-Tung Lin<br>
+**CAIP 2025** · Springer LNCS 15621, pp. 39–52 · [Architecture](https://listenmudasir.github.io/images/pubs/par-caip25.jpg) · [Project overview](https://github.com/listenmudasir/PAR-2025)
 
-- **[Try CNN Foundations Lab](https://listenmudasir.github.io/cnn-foundations-lab/)** — Draw a character and follow its activations through convolution, pooling and classification in your browser. [Source](https://github.com/listenmudasir/cnn-foundations-lab)
-- **[Avoid temporal leakage](https://github.com/listenmudasir/temporal-leakage-aware-data-splitting)** — Learn how to keep adjacent frames and repeated views of the same object from leaking across training and test sets.
+We use CLIP to compare full-body and lower-body crops with 160 attribute prompts. A graph attention network learns dependencies among the attributes from these similarity scores.
 
 <details>
-<summary><strong>Technical background and earlier work</strong></summary>
+<summary>Benchmark results and limitations</summary>
 
-- **Tools** · Python, C++, PyTorch, TensorFlow, OpenCV, Detectron2, MMDetection and FastReID.
-- **Multi-camera tracking** · My master’s thesis at NTPU explored tracklet refinement and clustering for cross-camera identity association. I competed in the 2024 AI City Challenge, Track 1.
-- **Computational imaging** · I worked on gaze estimation with under-display cameras using SCUNet, MobileViT and geometric modeling. My [noise simulator](https://github.com/listenmudasir/Noise-Simulation) creates paired images for restoration experiments.
-- **Teaching** · Teaching assistant for Artificial Neural Networks and Deep Learning at NTPU.
-- **Scholarships** · EECS Graduate Scholarship at NTPU and the AICTE PMSSS Undergraduate Merit Scholarship in India.
+- **TRACE-VL** · On MIVIA-IWDD, video-level detection F1 was 0.788 on the 100-video validation set and 0.405 on the private test set. Generalization to unfamiliar scenes remains an open problem.
+- **WasteVision** · On the IWDD 2026 private test set, the model scored 0.42 F1 for detection and 0.79 D<sub>norm</sub> for onset localization.
+- **Pedestrian attributes** · Mean accuracy was 69.8% on the PAR 2025 contest’s private test set.
 
 </details>
+
+## Research resources
+
+- [Temporal leakage in video datasets](https://github.com/listenmudasir/temporal-leakage-aware-data-splitting) · How to design train, validation and test splits when adjacent frames share the same objects and backgrounds.
+- [CNN Foundations Lab](https://listenmudasir.github.io/cnn-foundations-lab/) · An interactive teaching tool for tracing activations and gradients through a convolutional network. [Source](https://github.com/listenmudasir/cnn-foundations-lab)
+
+## Applied computer vision
+
+I’m a computer vision intern at the **Industrial Technology Research Institute (ITRI)** in Taiwan. My industrial inspection projects include [generating segmentation masks from bounding boxes](https://github.com/listenmudasir/filter-annotation-refiner) and [segmenting surface defects on filter cartridges](https://github.com/listenmudasir/filter-inspection). I also curate [Awesome Open Source AOI](https://github.com/listenmudasir/Awesome-OpenSource-AOI), a directory of third-party inspection tools.
