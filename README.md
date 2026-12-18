@@ -9,9 +9,19 @@
   <a href="publications.bib">BibTeX</a>&nbsp; · &nbsp;<a href="mailto:listenmudasir@gmail.com">Email</a>&nbsp; · &nbsp;<a href="https://linkedin.com/in/mudasir-hussain-bhat">LinkedIn</a>
 </p>
 
-I’m **Mudasir Hussain Bhat**, a PhD student in Computer Science and Information Engineering at **National Taipei University**, Taiwan. I’m a research assistant in the [Intelligent Multimedia Systems Lab](https://imslab.csie.ntpu.edu.tw/), advised by [Prof. Daw-Tung Lin](https://www.csie.ntpu.edu.tw/~dalton/).
+I’m **Mudasir Hussain Bhat**, an AI researcher and PhD student in Computer Science and Information Engineering at **National Taipei University**, Taiwan. I work with [Prof. Daw-Tung Lin](https://www.csie.ntpu.edu.tw/~dalton/) as a research assistant in the [Intelligent Multimedia Systems Lab](https://imslab.csie.ntpu.edu.tw/).
 
-My research focuses on **temporal reasoning in vision–language models**. In long videos, the clearest evidence of an action can appear after it ends. I study how models can use persistent changes in a scene to identify the action and recover its start time. My earlier work explored [multi-camera tracking](https://imslab.csie.ntpu.edu.tw/index.php/member) and pedestrian attribute recognition.
+My research spans **computer vision, multimodal learning, and industrial AI**. I study how models learn from images and language. A recurring question in my work is which visual cues remain reliable when the viewpoint, image quality, or environment changes.
+
+I explored this question in my [master’s thesis on multi-camera tracking](https://listenmudasir.github.io/#projects). Alongside my PhD, I work on automated optical inspection as a computer vision intern at Taiwan’s **Industrial Technology Research Institute (ITRI)**.
+
+## Research and open source
+
+**Multimodal learning** · I combine visual features with language and graph models to reason about relationships between [pedestrian attributes](https://github.com/listenmudasir/PAR-2025). In my work on event localization, I use changes in a scene to distinguish actions that look similar but have different outcomes.
+
+**Computational imaging** · I explore how to recover fine detail from degraded images, particularly for under-display cameras. My projects include [frequency-aware attention for image restoration](https://github.com/listenmudasir/Image-Denosing-) and a [reproducible image degradation pipeline](https://github.com/listenmudasir/Noise-Simulation).
+
+**Industrial machine vision** · I build tools for [segmentation mask refinement](https://github.com/listenmudasir/filter-annotation-refiner) and [surface defect inspection](https://github.com/listenmudasir/filter-inspection). The inspection system uses [Robert Lee’s camera interface](https://github.com/RobertLee0522/NIRcam-first). I also curate an [independent guide to open-source inspection tools](https://github.com/listenmudasir/Awesome-OpenSource-AOI).
 
 ## Selected publications
 
@@ -19,10 +29,10 @@ My research focuses on **temporal reasoning in vision–language models**. In lo
 **Mudasir Hussain Bhat**, Daw-Tung Lin<br>
 *IEEE/CVF Winter Conference on Applications of Computer Vision* · **WACV 2027** · Accepted
 
-We compare SigLIP 2 embeddings at two time scales and use text descriptions to distinguish activities with similar motion but different outcomes, such as depositing waste and collecting it.
-
 <details>
 <summary>Video examples and evaluation</summary>
+
+We compare SigLIP 2 embeddings at two time scales and use text descriptions to distinguish activities with similar motion but different outcomes, such as depositing waste and collecting it.
 
 [![Four video sequences showing a dumping event at 34 seconds, litter collection, a bin being emptied, and previously discarded items.](https://listenmudasir.github.io/images/pubs/tracevl.jpg)](https://listenmudasir.github.io/images/pubs/tracevl.jpg)
 
@@ -36,10 +46,10 @@ On MIVIA-IWDD, video-level detection F1 was 0.788 on the 100-video validation se
 **Mudasir Hussain Bhat**, Daw-Tung Lin<br>
 *WasteVision Workshop* · **WACV 2026** · pp. 637–644
 
-We combine motion cues from VideoMAE features with changes in scene state, then aggregate onset estimates across clips to produce one timestamp.
-
 <details>
 <summary>Model architecture and evaluation</summary>
+
+We combine motion cues from VideoMAE features with changes in scene state, then aggregate onset estimates across clips to produce one timestamp.
 
 [![VideoMAE encodes multiple clips. Motion features, scene transitions and release cues inform the final onset estimate.](https://listenmudasir.github.io/images/pubs/onset-wacvw26.jpg)](https://listenmudasir.github.io/images/pubs/onset-wacvw26.jpg)
 
@@ -51,10 +61,10 @@ On the IWDD 2026 private test set, the model scored 0.42 F1 for detection and 0.
 **Mudasir Hussain Bhat**, Daw-Tung Lin<br>
 *Computer Analysis of Images and Patterns* · **CAIP 2025** · LNCS 15621, pp. 39–52 · [Project](https://github.com/listenmudasir/PAR-2025)
 
-We match full-body and lower-body views to 160 text prompts with CLIP. A graph attention network uses the resulting similarity scores to model dependencies between attributes.
-
 <details>
 <summary>Model architecture and evaluation</summary>
+
+We match full-body and lower-body views to 160 text prompts with CLIP. A graph attention network uses the resulting similarity scores to model dependencies between attributes.
 
 [![CLIP embeds two views of a pedestrian and 160 attribute prompts. Their similarity scores feed a graph classifier.](https://listenmudasir.github.io/images/pubs/par-caip25.jpg)](https://listenmudasir.github.io/images/pubs/par-caip25.jpg)
 
@@ -62,15 +72,9 @@ The model achieved 69.8% mean accuracy on the PAR 2025 private test set.
 
 </details>
 
-## Industrial intelligence
+## Teaching and evaluation
 
-As a computer vision intern at the **Industrial Technology Research Institute (ITRI)** in Taiwan, I work on automated optical inspection.
+I was a teaching assistant for *Artificial Neural Networks and Deep Learning* at National Taipei University. I also develop interactive lessons and reproducible experiments for students of machine learning.
 
-- **[Filter Annotation Refiner](https://github.com/listenmudasir/filter-annotation-refiner)** converts bounding boxes into segmentation masks with SAM 3 and flags uncertain annotations for review.
-- **[Filter Inspection](https://github.com/listenmudasir/filter-inspection)** integrates a WideResNet backbone and feature pyramid network with [Robert Lee’s camera interface](https://github.com/RobertLee0522/NIRcam-first) to segment surface defects on water filter cartridges.
-- **[Awesome Open Source AOI](https://github.com/listenmudasir/Awesome-OpenSource-AOI)** is an independent directory I curate of third-party inspection tools, with licensing notes and a HALCON capability map.
-
-## Research and teaching resources
-
-- **[CNN Foundations Lab](https://listenmudasir.github.io/cnn-foundations-lab/)** lets students trace a handwritten character through a CNN, inspect activations and compare models trained on different data. [Source and benchmarks](https://github.com/listenmudasir/cnn-foundations-lab)
-- **[Temporal leakage in video datasets](https://github.com/listenmudasir/temporal-leakage-aware-data-splitting)** explains how to split sequential images without letting adjacent frames inflate test scores.
+- [CNN Foundations Lab](https://listenmudasir.github.io/cnn-foundations-lab/) — Draw a character, inspect the network’s activations, and compare models trained on different data. [Code and benchmarks](https://github.com/listenmudasir/cnn-foundations-lab)
+- [Data splitting for computer vision](https://github.com/listenmudasir/temporal-leakage-aware-data-splitting) — Reproduce an experiment in which a classifier achieves perfect accuracy on synthetic data with random labels, then see what changes when entire objects are held out.
