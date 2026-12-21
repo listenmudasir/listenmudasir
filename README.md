@@ -1,6 +1,8 @@
 <picture>
-  <source media="(max-width: 650px)" srcset="assets/research-mobile.svg">
-  <img width="100%" src="assets/research.svg" alt="Mudasir Hussain Bhat — PhD Researcher in Artificial Intelligence, Computer Vision and Industrial Intelligence">
+  <source media="(max-width: 650px) and (prefers-reduced-motion: reduce)" srcset="assets/research-mobile.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/research.svg">
+  <source media="(max-width: 650px)" srcset="assets/research-mobile-motion.svg">
+  <img width="100%" src="assets/research-motion.svg" alt="Mudasir Hussain Bhat — PhD Researcher in Artificial Intelligence, Computer Vision and Industrial Intelligence">
 </picture>
 
 <p align="center">
